@@ -1,0 +1,21 @@
+h1{
+    font-size: 30px;
+    font-style: italic;
+    color: red;
+    width: auto;
+    text-align: center;
+}
+
+.pics{
+    margin: 0 auto;
+   display: flex;
+   justify-content: space-evenly;
+}
+
+.pic{
+    width: 15%;
+}
+
+.picture{
+    width: 15%;
+}

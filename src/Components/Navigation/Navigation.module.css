@@ -1,0 +1,28 @@
+nav{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.image{
+    width: 60px;
+    height: 60px;
+}
+
+ul li{
+    list-style: none;
+    
+}
+ul{
+    display: flex;
+    gap: 20px;
+
+}
+
+button{
+    background-color: red;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    height: 30px;
+
+}
